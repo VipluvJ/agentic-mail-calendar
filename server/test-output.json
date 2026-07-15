@@ -1,0 +1,130 @@
+[
+  {
+    "type": "tool_call_item",
+    "rawItem": {
+      "type": "function_call",
+      "id": "fc_083527cd4193e4f0006a5444b9d68c8196bcb7901f471e5e69",
+      "callId": "call_kU7NTOLyZT3Ib0Ganr4P9zXZ",
+      "name": "list_operations",
+      "status": "completed",
+      "arguments": "{\"plugin\":\"gmail\"}",
+      "providerData": {
+        "id": "fc_083527cd4193e4f0006a5444b9d68c8196bcb7901f471e5e69",
+        "type": "function_call"
+      }
+    },
+    "agent": {
+      "name": "corsair-test"
+    }
+  },
+  {
+    "type": "tool_call_output_item",
+    "rawItem": {
+      "type": "function_call_result",
+      "name": "list_operations",
+      "callId": "call_kU7NTOLyZT3Ib0Ganr4P9zXZ",
+      "status": "completed",
+      "output": {
+        "type": "text",
+        "text": "gmail.api.messages.list\ngmail.api.messages.get\ngmail.api.messages.send\ngmail.api.messages.delete\ngmail.api.messages.modify\ngmail.api.messages.batchModify\ngmail.api.messages.trash\ngmail.api.messages.untrash\ngmail.api.labels.list\ngmail.api.labels.get\ngmail.api.labels.create\ngmail.api.labels.update\ngmail.api.labels.delete\ngmail.api.drafts.list\ngmail.api.drafts.get\ngmail.api.drafts.create\ngmail.api.drafts.update\ngmail.api.drafts.delete\ngmail.api.drafts.send\ngmail.api.threads.list\ngmail.api.threads.get\ngmail.api.threads.modify\ngmail.api.threads.delete\ngmail.api.threads.trash\ngmail.api.threads.untrash"
+      }
+    },
+    "agent": {
+      "name": "corsair-test"
+    },
+    "output": "gmail.api.messages.list\ngmail.api.messages.get\ngmail.api.messages.send\ngmail.api.messages.delete\ngmail.api.messages.modify\ngmail.api.messages.batchModify\ngmail.api.messages.trash\ngmail.api.messages.untrash\ngmail.api.labels.list\ngmail.api.labels.get\ngmail.api.labels.create\ngmail.api.labels.update\ngmail.api.labels.delete\ngmail.api.drafts.list\ngmail.api.drafts.get\ngmail.api.drafts.create\ngmail.api.drafts.update\ngmail.api.drafts.delete\ngmail.api.drafts.send\ngmail.api.threads.list\ngmail.api.threads.get\ngmail.api.threads.modify\ngmail.api.threads.delete\ngmail.api.threads.trash\ngmail.api.threads.untrash"
+  },
+  {
+    "type": "tool_call_item",
+    "rawItem": {
+      "type": "function_call",
+      "id": "fc_083527cd4193e4f0006a5444bb00608196a8897d7e036d95b3",
+      "callId": "call_yJXoVp5dGsTBltxhvHiHVjqB",
+      "name": "get_schema",
+      "status": "completed",
+      "arguments": "{\"path\":\"gmail.api.messages.send\"}",
+      "providerData": {
+        "id": "fc_083527cd4193e4f0006a5444bb00608196a8897d7e036d95b3",
+        "type": "function_call"
+      }
+    },
+    "agent": {
+      "name": "corsair-test"
+    }
+  },
+  {
+    "type": "tool_call_output_item",
+    "rawItem": {
+      "type": "function_call_result",
+      "name": "get_schema",
+      "callId": "call_yJXoVp5dGsTBltxhvHiHVjqB",
+      "status": "completed",
+      "output": {
+        "type": "text",
+        "text": "Send an email to one or more recipients  [write]\n\ninput {\n  userId?: string\n  raw: string  // Base64url-encoded RFC 2822 email — do NOT pass plain email text. Build the MIME message (From, To, Subject, Content-Type headers, blank line, body; lines separated by \\r\\n), then base64url-encode: standard base64, replace + with -, / with _, remove trailing =.\n  threadId?: string\n}\n\noutput {\n  id?: string\n  threadId?: string\n  labelIds?: string[]\n  snippet?: string\n  historyId?: string\n  internalDate?: string | number | Date\n  sizeEstimate?: number\n  payload?: { partId?: string, mimeType?: string, filename?: string, headers?: { name?: string, value?: string }[], body?: { attachmentId?: string, size?: number, data?: string }, parts: lazy }\n  raw?: string  // Full RFC 2822 message in base64url encoding (when format=raw). Not plain text — decode base64url before reading headers/body.\n}"
+      }
+    },
+    "agent": {
+      "name": "corsair-test"
+    },
+    "output": "Send an email to one or more recipients  [write]\n\ninput {\n  userId?: string\n  raw: string  // Base64url-encoded RFC 2822 email — do NOT pass plain email text. Build the MIME message (From, To, Subject, Content-Type headers, blank line, body; lines separated by \\r\\n), then base64url-encode: standard base64, replace + with -, / with _, remove trailing =.\n  threadId?: string\n}\n\noutput {\n  id?: string\n  threadId?: string\n  labelIds?: string[]\n  snippet?: string\n  historyId?: string\n  internalDate?: string | number | Date\n  sizeEstimate?: number\n  payload?: { partId?: string, mimeType?: string, filename?: string, headers?: { name?: string, value?: string }[], body?: { attachmentId?: string, size?: number, data?: string }, parts: lazy }\n  raw?: string  // Full RFC 2822 message in base64url encoding (when format=raw). Not plain text — decode base64url before reading headers/body.\n}"
+  },
+  {
+    "type": "tool_call_item",
+    "rawItem": {
+      "type": "function_call",
+      "id": "fc_083527cd4193e4f0006a5444bc26188196866a39a67bd577f0",
+      "callId": "call_YeCIbX37EH48RWmYpEeV8cdy",
+      "name": "corsair_setup",
+      "status": "completed",
+      "arguments": "{\"tenantId\":\"default\"}",
+      "providerData": {
+        "id": "fc_083527cd4193e4f0006a5444bc26188196866a39a67bd577f0",
+        "type": "function_call"
+      }
+    },
+    "agent": {
+      "name": "corsair-test"
+    }
+  },
+  {
+    "type": "tool_call_output_item",
+    "rawItem": {
+      "type": "function_call_result",
+      "name": "corsair_setup",
+      "callId": "call_YeCIbX37EH48RWmYpEeV8cdy",
+      "status": "completed",
+      "output": {
+        "type": "text",
+        "text": "Setup failed: setupCorsair: invalid corsair instance"
+      }
+    },
+    "agent": {
+      "name": "corsair-test"
+    },
+    "output": "Setup failed: setupCorsair: invalid corsair instance"
+  },
+  {
+    "type": "message_output_item",
+    "rawItem": {
+      "id": "msg_083527cd4193e4f0006a5444bd253c8196bb881138f74ae78b",
+      "type": "message",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "output_text",
+          "text": "I'm unable to send the email because the Gmail service is not properly set up or authorized in this environment. If you want to proceed, please configure the Gmail integration for Corsair, and let me know once it's set up. I can then send the email for you.",
+          "providerData": {
+            "annotations": [],
+            "logprobs": []
+          }
+        }
+      ],
+      "status": "completed",
+      "providerData": {}
+    },
+    "agent": {
+      "name": "corsair-test"
+    }
+  }
+]

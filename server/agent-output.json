@@ -1,0 +1,250 @@
+[
+  {
+    "type": "reasoning_item",
+    "rawItem": {
+      "type": "reasoning",
+      "id": "rs_093ae7551e847789006a551ab3f84c81959708725bfdd6ce1e",
+      "content": [],
+      "providerData": {
+        "id": "rs_093ae7551e847789006a551ab3f84c81959708725bfdd6ce1e",
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABqVRq1wHjrVt2IIVgCe8emQyKZGIZ-4vl8gQCFdBysfSQqJ7ASX2QcPriK-mZ_79XtGjZzwLKK78QmWI-n7jGNNVsWCoAiaOiN1SpQd1n8wa3urmJfrLpctRfzhWIrBPTy2wESaIEsSs3xSFonBXI4E1dTfklDfDOpdPo80As43dsMu1AMFE8hUsgQPmSujn3vIUmJEdoBlxqGrpLYlUr_fbwigDWQiatUjKxmMyNCTIDKHup9KjDlT3cbdmPsoBFiXnrbOdtdHqz2uWZJRL1ti1ZIiCaHQVCuBE8P0fJB2DAEJfu8E3dQSlgYPSBIg2sKW3GYf22W7IrjRIKxx4uz9kiYZKWBjDBUDW2S06s0rE6Gp11Xy1KkVfdtbTHeW7t9MzkD1DPD9RMAdGDQ234087k3Yp0ECiCoZuGRsC73JNVeRKz7go1jcEhLfMYggYMnFfyiHIJuXSfqfoP4wfcjNIqVPcxiGQ2k62q64Z14FqazIVx_CjAGUT4TiFXBlP4WS30D8l-g07YaV0jOqgKf2s026soTGx8NvbYDBvnSuTJ2p78R9mQorQjFdXx04oemrLcT2iUX6E4JW8BRQmGewoeCdeY0ANcWhVXzj-O17CNy7Uo7F2eM-FZ3dGJ0YI-K9Kn2VLMSGQWlrSaqPtEqzykzcgLHQf53cHUj1Ul4Bx7UMJPVuz0nkJZB_IvF7pwIf1nAiTPQ_KqnL5RkxuTcvSfclcq9ioO29iMkYsUUBB3051Hmf39znSxILd1QzBa3jMLXQjEJv-YfDUNdWcLXO4B1mYGA3gmfip2ohLtxZFlmWMAlCClH8ciesr_k2rQqBKW2lud-SeO1SNNOoCxRBqXWEotFQCtW0UQq4R400HXUxQr1iYXl5Me8gOM-17t6C8LIve3DQOR8z_TMx31Nvm8ks55HnyabIZqGSP__j6BAqGuKYTEplzVcEMepaj2Z110WarSdTa_wIpH4O2CdUEVQfvEihDbdLhHOLtbDHhrs8POudiV-Ke4zQO77wbl9zHjU2UOznoMMUY6uvhyXbPUAhH4vi4jdlpjA7OrL5lh9EYEdwNUc-avdTqhIUXR8XUy2f1zEaHZKfsRzBvZwLakgtujHfFTIywu5E7yZq1Iu0tA48JXi-WYxtQMeCc1UMofuaJ6aTiqc1hlD2g6qWQWxErAiSV7bHwU2oGG6NvcWbqTeDNmm0TrsENfeGAabnYiFb1t4WRAvM_8rHFd1mDRNhWRZA2Zc78x1IfrJiVjdSINc8W4xqAFq-PJUK93pwsoPbB_77sqJRAOIzcvps4sURRWmF3Pa4Y5riy9mik6tpMvOugTcYlHtZZ32D6KT5swmBAxS2GXTyCHDrR_oDV_y79_pqeMAutUw-iyxnUYgGsu9EFhfXd_28IVQ_LhmMRX0FeeyIP2MruRKGtSJRqy_X__JTlz5rE737zOQqug0pcox-j_nCSkigf5FJUB2l85kmFo4iISDsrHl4VI71SoGH8cSjQWFRNgiENKqjhbXDN-s9_Koife1bTpcyFLEYbSGJq-pIVKrKXo5UQyOceLyQNSryg3whZhbG4gyIdgI6seKQoMnsHmKShKJNUFItZ8aSD3dhcJIK38NB5-hRHRgZQD0t8baWzE4ydp5oexqLJdjib6GW9U7XaTWmGt8-t8TOMnhysIiLFpgbBhNXmd_X4NARUDg6YZgskDXPt-UyPcu-zMWTz3pWLSrqQaxG5h460ywMmUxwGFcmzdhNqBO2VgJPNVc3Mu8-XdnXF6ucIXgUmt4ySrU_10EDj_gBvOW9kRliDVtqJ4MuRjIJStsNSsA5210V1bmwpJE-2xMi2A="
+      }
+    },
+    "agent": {
+      "name": "Email Assistant"
+    }
+  },
+  {
+    "type": "tool_call_item",
+    "rawItem": {
+      "type": "function_call",
+      "id": "fc_093ae7551e847789006a551ab54e388195b6992dbd851e3973",
+      "callId": "call_15PqYU3CcqtBkwsIu9JGcQeo",
+      "name": "list_operations",
+      "status": "completed",
+      "arguments": "{}",
+      "providerData": {
+        "id": "fc_093ae7551e847789006a551ab54e388195b6992dbd851e3973",
+        "type": "function_call"
+      }
+    },
+    "agent": {
+      "name": "Email Assistant"
+    }
+  },
+  {
+    "type": "tool_call_output_item",
+    "rawItem": {
+      "type": "function_call_result",
+      "name": "list_operations",
+      "callId": "call_15PqYU3CcqtBkwsIu9JGcQeo",
+      "status": "completed",
+      "output": {
+        "type": "text",
+        "text": "gmail.api.messages.list\ngmail.api.messages.get\ngmail.api.messages.send\ngmail.api.messages.delete\ngmail.api.messages.modify\ngmail.api.messages.batchModify\ngmail.api.messages.trash\ngmail.api.messages.untrash\ngmail.api.labels.list\ngmail.api.labels.get\ngmail.api.labels.create\ngmail.api.labels.update\ngmail.api.labels.delete\ngmail.api.drafts.list\ngmail.api.drafts.get\ngmail.api.drafts.create\ngmail.api.drafts.update\ngmail.api.drafts.delete\ngmail.api.drafts.send\ngmail.api.threads.list\ngmail.api.threads.get\ngmail.api.threads.modify\ngmail.api.threads.delete\ngmail.api.threads.trash\ngmail.api.threads.untrash\ngooglecalendar.api.events.create\ngooglecalendar.api.events.get\ngooglecalendar.api.events.getMany\ngooglecalendar.api.events.update\ngooglecalendar.api.events.delete\ngooglecalendar.api.calendar.getAvailability"
+      }
+    },
+    "agent": {
+      "name": "Email Assistant"
+    },
+    "output": "gmail.api.messages.list\ngmail.api.messages.get\ngmail.api.messages.send\ngmail.api.messages.delete\ngmail.api.messages.modify\ngmail.api.messages.batchModify\ngmail.api.messages.trash\ngmail.api.messages.untrash\ngmail.api.labels.list\ngmail.api.labels.get\ngmail.api.labels.create\ngmail.api.labels.update\ngmail.api.labels.delete\ngmail.api.drafts.list\ngmail.api.drafts.get\ngmail.api.drafts.create\ngmail.api.drafts.update\ngmail.api.drafts.delete\ngmail.api.drafts.send\ngmail.api.threads.list\ngmail.api.threads.get\ngmail.api.threads.modify\ngmail.api.threads.delete\ngmail.api.threads.trash\ngmail.api.threads.untrash\ngooglecalendar.api.events.create\ngooglecalendar.api.events.get\ngooglecalendar.api.events.getMany\ngooglecalendar.api.events.update\ngooglecalendar.api.events.delete\ngooglecalendar.api.calendar.getAvailability"
+  },
+  {
+    "type": "reasoning_item",
+    "rawItem": {
+      "type": "reasoning",
+      "id": "rs_093ae7551e847789006a551ab6d4a08195be80106922d9adf9",
+      "content": [],
+      "providerData": {
+        "id": "rs_093ae7551e847789006a551ab6d4a08195be80106922d9adf9",
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABqVRq4Sje_EPYDUkV1oddC6M88LmRGPdns-WFfyvc1L3ddHnziw548KMDDJA0Io2CukX1DoxToFdWUIFw13N1-Ze3-yOpHt9TecE0vNKK8BlEsUOOJ4L50jRirE4yjCmXjcjreWeY62JIfarbEVYSzDksgIK43pZtMUI2krs0NiFNRqI0VmkK4r-EkneKrJCC7SgYDnMQ68VzW38Pq-Hapub06ylkw9nRNZ0daBITITtrFhe7KqHlXLr5Aru_iZLcJtL_jPEZhK1hHFJNCerFqopz0s5ToUXfS0R6pv54cFP_F6kRkucH2_mYGIGdTZ5yYbVzL8I_gSlqRiAt7FK8NDu3GIwaCqO39PazzLz2CXh1sgx4a2z84BM5koSkUpaweDXJZKQC5_iDhCSEnFalUK-EPRWtKV6bTmfOLgFLfiNibfYSsw06PPJesHOV0swULfq2pV4rk4SDf_57DmxYCEHqq3AvDd1Evfo7XyXcGQuhyXsaW0t8ImjU1c9h9itUhph4FgjTf2SZxeCKMuRSiYU5dRGLhb-qisczyRFZfGC7qeG6RCeLXIXnk4pvreHgrDXmRAN8Sfi_gTo0ebTMIjYDgbBMtX7Uj0Q4-jw1K_mNob_qeOz1Q-szhkaeWnrUoHRP4Du6gWvKyJmsA8yJHKFVrQaDzY_xMSpfjjsUF45pWkO-3Clb3kNmmWZkUvNU3TJa_pasa4suo2Um1aQi3s803NtHRo4AdiZ8qUjqToXGa4Kmmv1ioAZh9nym9vi5TurvWyicXnhGDGfHKgR1r--tywebnLPbniE9iDm6Zu_1avalKUcnJ95nAHRAyI0XZuCnimAlAj8eZwVecF4tDXu3LzMauxQ3Ane5T_CnYfQPdyrW5Aprh4H-BSJDXbQPw_SjZ8WKi4Hsuhaqzlwr5qOW0tswQ8r_n4KPqywmJW9wLmu_NvkyDhmqfq47_peRa6MjrL5QudsSDw5cVa-GPyQ4OJh624h36qbsM-yoLghNFvw6WQcA9fbkvqN2jwUH0T73aMLYMktOh58WW62zfmLx-L3HXnZd2dFz0RlxmUTlkl1iOCrgCbhVbuzLZCloQY6uZJpoPySFunCIO91aK3oX43a1jIOM6xP4J66RdGOkLMnYgTzQR1j7tiD4n_CmDvW_HesRloi5NbNT3-fG6Fu1keBy23XjFPgV7_tfeM5VOk3r2xtU7Y-z-pDSyt0-FSEK_EGzMLzvEvfwfWlDueVUfjBEwOwL5eQ1e6h3JTkMacUu9PvHha37riIobB_4uQHugJb1VAOq_pqUP5NjNKKp8xRjI-HXFU4mZE3e4OnsLAfdVglzzh_T44xKh0gP99gh7Gji7AeiYI1OQhDNKTOyr_g0hADY2z0Ocqf1VziMpwSKbmS84QRcjSCq_7UKaV7uPHYfXIdABRWVyiokUV0j5Rw=="
+      }
+    },
+    "agent": {
+      "name": "Email Assistant"
+    }
+  },
+  {
+    "type": "tool_call_item",
+    "rawItem": {
+      "type": "function_call",
+      "id": "fc_093ae7551e847789006a551ab7f2d48195ab7408285ef5f287",
+      "callId": "call_yRNzxxOyx2P0onuwBDLDFZoC",
+      "name": "get_schema",
+      "status": "completed",
+      "arguments": "{\"path\":\"gmail.api.messages.send\"}",
+      "providerData": {
+        "id": "fc_093ae7551e847789006a551ab7f2d48195ab7408285ef5f287",
+        "type": "function_call"
+      }
+    },
+    "agent": {
+      "name": "Email Assistant"
+    }
+  },
+  {
+    "type": "tool_call_output_item",
+    "rawItem": {
+      "type": "function_call_result",
+      "name": "get_schema",
+      "callId": "call_yRNzxxOyx2P0onuwBDLDFZoC",
+      "status": "completed",
+      "output": {
+        "type": "text",
+        "text": "Send an email to one or more recipients  [write]\n\ninput {\n  userId?: string\n  raw: string  // Base64url-encoded RFC 2822 email — do NOT pass plain email text. Build the MIME message (From, To, Subject, Content-Type headers, blank line, body; lines separated by \\r\\n), then base64url-encode: standard base64, replace + with -, / with _, remove trailing =.\n  threadId?: string\n}\n\noutput {\n  id?: string\n  threadId?: string\n  labelIds?: string[]\n  snippet?: string\n  historyId?: string\n  internalDate?: string | number | Date\n  sizeEstimate?: number\n  payload?: { partId?: string, mimeType?: string, filename?: string, headers?: { name?: string, value?: string }[], body?: { attachmentId?: string, size?: number, data?: string }, parts: lazy }\n  raw?: string  // Full RFC 2822 message in base64url encoding (when format=raw). Not plain text — decode base64url before reading headers/body.\n}"
+      }
+    },
+    "agent": {
+      "name": "Email Assistant"
+    },
+    "output": "Send an email to one or more recipients  [write]\n\ninput {\n  userId?: string\n  raw: string  // Base64url-encoded RFC 2822 email — do NOT pass plain email text. Build the MIME message (From, To, Subject, Content-Type headers, blank line, body; lines separated by \\r\\n), then base64url-encode: standard base64, replace + with -, / with _, remove trailing =.\n  threadId?: string\n}\n\noutput {\n  id?: string\n  threadId?: string\n  labelIds?: string[]\n  snippet?: string\n  historyId?: string\n  internalDate?: string | number | Date\n  sizeEstimate?: number\n  payload?: { partId?: string, mimeType?: string, filename?: string, headers?: { name?: string, value?: string }[], body?: { attachmentId?: string, size?: number, data?: string }, parts: lazy }\n  raw?: string  // Full RFC 2822 message in base64url encoding (when format=raw). Not plain text — decode base64url before reading headers/body.\n}"
+  },
+  {
+    "type": "reasoning_item",
+    "rawItem": {
+      "type": "reasoning",
+      "id": "rs_093ae7551e847789006a551ab9b9e481958d80a6ae25bb2456",
+      "content": [],
+      "providerData": {
+        "id": "rs_093ae7551e847789006a551ab9b9e481958d80a6ae25bb2456",
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABqVRrBxctuJLZjm_t5kLAJ-5pAd-vePyzAlsUCffSFGGEiIYoP0SZ88kriDSZgKzv1NztubudpTdgGEp6zjpXXTBFw5COWWNfdUCYx45XTDWNV_g8_TTZgWQtrOJcrf33E8S4QySZ2D_b2cLupZ-74gR9cxHnIBavlkB_8BOipkQKQDkPy2RDqoj0X74mge132gJcMDCpra4drOa_dA2igKiBA5MZHu-ERKVgJVZ8cnkjrMFQx1OEtGc-xw31ky2pkXr4xj3_1FLPd6JGZB9NhLvbwiOJw4dTA_2TRLaHaYBbjVzGjFM8wj8DO6sCru988Y8agYUOH0AooXdlVNNjaFstFq22h8ybSPnKkN_Rbf0AW_mNfsbREZAPC49xz4rLEG4lPduTRGZcRL1KdGPdsGrOwk0un40xCKHM9VTROMzgmtqtHW8eH3BtNMm6qmHNArZxVJf3HxIDYioGCLPv2n5BeM1FIvtgrvhRhlV8ftXMWn-E-602ESzeRVRFvc8ucW3CK2yMdM7XuAsgGerjg7JbQspvSEAMda6ijhB1OL4pcuDU7TTTNo88ig_ZxmsZXQbYwG8wK3EF-VgLH5_xUG9qEoQwvJaoC42IigYQD74ZH8iKKgKE69CjB1s4ujTTrLASvjD14sjLd0cYNVUT9mfSsS8wBnusru-FMzAW5O9KkQEXHPYoszZtrpULeL4qOowY8Ix9ciYQMKwEAvelu01ulYKq5eVA0jYtP2TLdZNQGh7Aoz-iS56uc84Vt528UvRgm4Umv5JpJaiAqVOlrgv7D-Hh42bLYRoC4Y1cxtdwBCheoDDQ7mN295XI3SY-VjFO0JQ-Qc8gPKG6geifqN2zNTOs0zPcwzvess_e_qVI5oUZlZJltaxV6-yIStn_nXShbu8JDFRTnNva_r25Q-sO6acp_NSsWqEQbF8r2g30Pt9c-m35Cg8WgoUlK9_o0wicikvpxJ-z1AM2IVzPi0Aon6rmTvrGhyOi5E25R_j5RGuKlF0I36QdYDrk3BbIV7AHfJ3m_-8lpM-JyH9-0S0e4HBcprkz1xQkzmEsYip3l5Mm5aJiuYjICQAIoLlfx2q3AyesjU9xKdz_-CgAxaaI-QmAq6WzU-6bMSjF19U38Jn9l0IxCEdyTu3EXJzH7m3hYKKy2iAQJ0i_3un0QRCkQXSPqGideMn2uMvXf_TajlPtUDaiNzoPkbvNdEeu9yK7QiuzyzU1w6jtfXyWzGG9B3NfOsouYFaWH3AglrYs5azBPhZRwPn800cCbyOIwrg2RgyFtIZdkOxDMLUkrvqS6uJgOijHX1lDD1VDmMoAYRHBgLE31HXsFRP-aZpClcOZlKigWu5xrTLQ3FV3IXnjDrFQw0h9mTk35AEmdIAvlempRW-zvI2oBMMSH0HG_oU6MuwBubKuHxk82l9gYVv4rOQ8tatXFOTW7j3ASKJ_fs9hZQf2R3EuBnfBRmT1eijF3a8l5WXKQiR26Y2zJIGQyTe_oOiXKZ8W6lSkvo-w-7O9_U4Fp-xTq_pm474-qUl93OmfhkNJCJNoKkOiCkfvRMm5XbhgSqQQdTACM5vZuGvNzq1aSgjKz7X_v-8BW2ux5pVCD7h19TKCUw_IGx9q_58Jx0BPEEzUQJS3Ka5OytHxmx2LYCdLQ0XHmLkG__0OpPUITgH9flFsii0d2DliqiLWYx8hc814XoUx5XNyqJgachSjlDYmfceiafpMNKpwcSb2uawTYmhV1mwAvUbVVhcOp1CONaey6tY887W5db3sBEPWh7RTRc09bme5UZ_tPrBsjXEfwmDAfv3vFTU9wcmzCbR4Y3GKscDtRrYbpgTKgZpalPl_342TRJ5nnN4eauPchYcBCYhN0GnYS43QNrmIhJFmWAxVDzcOpA-5wDOSyK_kQdhaise4HVsZSoSs2FWmBeIZCYhatuo3VS33p-OwuHovZ-LHvsJVUVyq_95e4Tc9i8NiRTjW0F0wJT-y9foOWF8JP5VxbVBx_ajoIYmgYq3-8St7QV3RvSArS6Z6oFrTvELJsejNYFLzBPULMG1bbz5qoWjLRRtCWoadGtglEsYuJzVRKfOjlT0cO2KZMMQjzPQeQ1PtQxu9HJZmboE2WHDNBBG9gr6ANcsPW1YXT8w0w2CcY6o_olqZ1eUUgA15x3muyCV2jdEhLtl1fDhry1_iEwmhRjnXHKK5EkM_tF3-gF0UjGklR9csJaaSOdGTjdfrH4QtEWbZLorpI9_zYy7OYEHRoTzD4fMEnZTdzQqXHN69tUaC4bLhm0dqGhJ64AUMWnAiuAviP7VGa2Hf5Qb-5rM526et23En1EotXCltkgmWzqZHFlyOFyFf-vSzSDoxg02lHNFpoNRTi5P7Ty7qXlWpGftsVULtnQvoU_CL6vjAGpIdTYz1J-_fIVfa4MFiCYkhCxSMCZVpq4tttVLVf_z7D_qDSFb0l8SFv4gQ6Grl_fvRfYSa2h4r3hJy7Qk0o2a8BwSO_mikMg68mFoeVZkBLan8E_ndHD5cPwh5UUacP7XmdMsvOSL35ydR2nlOlefVOyslxZcQNytzpZhcm1JqFNMVOr-s6fWbT32e7uz4R6nUH4NOt43mjNgrbuNfWzbBOhLAD7FJZ9xHmJvR4OmjjvuWKJvDwn3Lgr9LeUHiJAY8G_FbKME_XT7wVdR5p2waCwf02we4ksWSz7dnVoFduvN9eA-fZT7W6JTCg0sc-dG4gl6D7zvNK_2kG05d1j7eCK8jk_1GCG4DFWczDLnax1Btx4feX7zs1maNhL7zQBG3B29a2cp4sRur791C7-VFdBTFtqQMA_trGsH1lf90vPt1ckIPh6eho8jhTuVfC02-zV1wLubCQjvQf7HbPYZ82Jhlvgi5vssieGUX4sBoOUpeX8c4RyVJUXmIApFebCYh2n8mtKpd-cJF4dV-LOBkbrtubdzqOJ339jKHyiXkkS2PDVKV9VbRs_ZL61h4N-XFamfZ3lYb0MZehugDhp2wdkwzo872VuJzL3M8Y6KwO6gIy3_DapXSEwVzJvNFGXOUFaqpcrVZ8qJ2lWVd99HR3zVVAYCRVQsDLngO0tg0cSCYxOVn_bMJW_D3Q7AoBGNx5KFpVFfAl7Ze9DD2S54_TmKCFnxxn8ih33PytCqMFkWrk4Gnpd7GjZx7ZnVJIKSJaQP0NGIGOJqOrtEZhNoxhBsTUS8ddCwk9it27j0ILplQXVVAScdjhA0UjPVLjU9f-U4zoSa32bsd7eSd_y_zB8K0dEfI5LzJ5qpvZ2qvzyzSlF6_Oj-w3_5f0fNxRMQOUfVkSGqwZQBcb-c1t48KlMln7BrUdOWuaZaw1NjmyABwKSrVcYMNPRB4B5MnETrnX7VDx5OqK1W4cg6zQu3WJ8zYpDsd36mcnkHgYgWwUXV9yXNmein5T-Nr3nqyBzoUAb3AFnSDWS6qbrEBFZfzRf28m0lAbJSUsYm7Xq5IoaCkmQ26uPBAYLWUfWsInfS3udwfT0Cm4WGC_C_2gvq0jCiDUmGD4GhKUXAgq3IjbgM9Nsl4YOpSgh_Ko_Kv8RG330815lhdZ4PLPo6AtyfMjUIeHowrigFYrxgKpWs9pe6NLZ_vJ1L5YN1J2EdGFSVbah2oueFWnHnremeNbA_DqTa77N_v82pREZxSgI3sfQgkvr7EXRJsoWt84LqrifuSJw4gWrgFIZTy3pyHL0jvRmC2HamDOTH_klWAJ0s10s9PDZ1oH8Oru5IxCPpazz63ROdJDFcy3FK0S6VQUsYrLevsDeDIAOYRvGsK0Z7ZWf38-XGcQKbsef_D83lzBl8wv8WKQJZDTHkOTjg_PMwDC2M0oJ-bx9hrYsSdCssOy6vGiMZSzJT0P8XcmxRp_63N8RBEz5SvgYrhcaKvlOz-bhQhYVeTWC65OBWNvbC72lu2FLARt_mvflxTd75mge1TnJow9weUuy6OxKkN3ZYBU4ViEepO3sey-cwn1iJiUOV_nJ2mFeIM0yKAiRZ0rrXyrX6lIJhW1ol7JeM85lKjKeubY679AOft5ASP7eEeMQOPMrBYyihFB_oRatUlgKfhEEgQxVhdY3Hat5yPmEZWjh1ZXKlcvXtHVQEyEJ9_NbKtCf4Pbf2Dy99CzpU7lE_JYk0uzGJKMiEUV5Rfab1mFqGuXUvwpPOYm0oYUu0jJ5Sf6IG_8YhAcFQU3M-krPABB3Fdxmf457J8gEwqN1Pbztko3o9150SHV6mFE_0sXEApHsOsoG8HSmygBUeWbqRZA4zLaqfar4HjImsZOEtGmb9-lDJ3LHros4yhE8deuAQyxMlwRnP5Cwf_VnFAFeCsX2PkkbaG8qcNlUu4VLLa9qkY-jprbXQrztFrtzOjiT6QTYHL29U2PlblhI2Sx0dV848vuAQNC3lfSGEDJ-JtoZV-mYpbIoseG9cyW8fyJzH3eydIICI0qMuzDVdJg8gohQNK5nHt_x5fO6xEinL9ldDHc1aZr"
+      }
+    },
+    "agent": {
+      "name": "Email Assistant"
+    }
+  },
+  {
+    "type": "tool_call_item",
+    "rawItem": {
+      "type": "function_call",
+      "id": "fc_093ae7551e847789006a551abfb2008195b126c609d23314b2",
+      "callId": "call_wPKGXbPUJh1d1KFrDemJGtuZ",
+      "name": "run_script",
+      "status": "completed",
+      "arguments": "{\"code\":\"const raw = 'To: vrj049@gmail.com\\\\r\\\\nSubject: Corsair Test\\\\r\\\\nContent-Type: text/plain; charset=\\\"UTF-8\\\"\\\\r\\\\n\\\\r\\\\nHello from test.js';\\nfunction base64urlEncode(str){\\n  const utf8 = Buffer.from(str, 'utf8');\\n  return utf8.toString('base64').replace(/\\\\+/g,'-').replace(/\\\\//g,'_').replace(/=+$/,'');\\n}\\nreturn base64urlEncode(raw);\"}",
+      "providerData": {
+        "id": "fc_093ae7551e847789006a551abfb2008195b126c609d23314b2",
+        "type": "function_call"
+      }
+    },
+    "agent": {
+      "name": "Email Assistant"
+    }
+  },
+  {
+    "type": "tool_call_output_item",
+    "rawItem": {
+      "type": "function_call_result",
+      "name": "run_script",
+      "callId": "call_wPKGXbPUJh1d1KFrDemJGtuZ",
+      "status": "completed",
+      "output": {
+        "type": "text",
+        "text": "\"VG86IHZyajA0OUBnbWFpbC5jb20NClN1YmplY3Q6IENvcnNhaXIgVGVzdA0KQ29udGVudC1UeXBlOiB0ZXh0L3BsYWluOyBjaGFyc2V0PSJVVEYtOCINCg0KSGVsbG8gZnJvbSB0ZXN0Lmpz\""
+      }
+    },
+    "agent": {
+      "name": "Email Assistant"
+    },
+    "output": "\"VG86IHZyajA0OUBnbWFpbC5jb20NClN1YmplY3Q6IENvcnNhaXIgVGVzdA0KQ29udGVudC1UeXBlOiB0ZXh0L3BsYWluOyBjaGFyc2V0PSJVVEYtOCINCg0KSGVsbG8gZnJvbSB0ZXN0Lmpz\""
+  },
+  {
+    "type": "reasoning_item",
+    "rawItem": {
+      "type": "reasoning",
+      "id": "rs_093ae7551e847789006a551ac2b8f8819593142b96246b4431",
+      "content": [],
+      "providerData": {
+        "id": "rs_093ae7551e847789006a551ac2b8f8819593142b96246b4431",
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABqVRrJzbFMyDk_56DK1TfwgWRqVl0ndgKCG8LR41WxEQfK3V3fmA6bVWwPbHtPbygRLHN7s_bTIbQbUEW9bt6Ee72MwSMn9flSgRW3bK1GoXwqk73cNcGd3M6jQQ0BsJsXyGzFinZd-4r7q2HPzg8b00sm7jDnA0PWJOeYGD9Ulgz0lGM35TdXJJZlCwfVQWYmI2Ab1HLfNd0O63gesWl6LMzzEPCYJ1e5T2S6FRSruELYp9fsPbJ-zCaLBFNduKLThvYs_8thIbqrCWNlA26muJTsNYsthvKSV7B3PlWDALVdoZZDzYcyp_DcdH2utA91iPGzYQxLzPjUgmt8bXX_nJEiPIJvrtoD590FsH-nGHie8P9NbYjI9djKE078NKGJ7AvWvGK6OYOkmExuqRUmsJDAPWm-oymBWDoLbDzO3SHrJBdE-aNi89bmLuxKQGnZbsJxTv1WD8eOpQY5tsMRkc3AjZgo7o0qc_7ObKp0kcy_BF0moVPUQ4yJ12XE9-9qKRz49s50U9EqSF9ybi9_c-wyYzjah2mOXACOzfHPGZNE0fOniA0QUoVpM_xdmbQSRHztcvqBgqK9xD8RIdZ5Ehs7_LN9oir8hIMk-WG6ZwCe-gZo-229Cn35kT5eA2WcgnM1UBbZS4FkHR7i5RwituYhHN0UlS-pj3DI62dlgcbplz7WEsitluSmmDObCjHXOL3X1O4s6JfFn4eREspcEG-xMaYtQUoCWVvt2nxHDeRmNiaURXmLyMTk5Cr3GIGndIBJi1Nv3SafGGv7wlWp4Px75OndPlTS976XIlcm95JMrvq0k9cYfSfCx741sQA0Wp1f0AnqxzdJXo-x0hRyalwuau7sQsBthhmubBUjJIqEfHSvM-qJEqodQKvSlui8KyeFYRQmJoaT8WM-oi-mPvuq3CGy3Q0hFoGOKfeu44hICmKosir_rqupYC2B7wPjJTtZ1MmoRkNXDddX32jlnAlx11eNkBTebSA95Mvrm8MqAcnqE8qcT0K15jXQ0YHGwMqnHaATrOj9U6WZOi6DLTof9Q7Vw-T0Uu_ljg4mY1lv9k6yWrYXyPfozPTBCsKZ4hPcXRwAbx79PvMiIk4z-LipmjoiayEb0kWD9eRH8ghZvph_YBZWrmYrlrFSWrTqnfur_NTOMRG_hWNINeH7mVyrRUJoaxm9yXWjaFI_7KstHrOSJyreoDRUw9H0T9bGf9KJ0TVCQSRYgO0G60NGEgIEnJNhFfLK5CrBBgN6BTekFPubNaAGIe9CcTmA0yRfGS4GhP6AessYEskG4sy7GYd0wANdh1Zjv3JUSDva2CumGod19KkV3sd5_zlrRzca_7oJUnoVhmE2giW6QJn3Xhyu6LATeDULA6oj-d-Q5kir6GkPH3kg0c6PCPHDILKavi2VHi5XbMW3qQFhtjP53GAaWyhXvdO4wGbO6z_pu8GP5-DCHMC6rTNfSnl0kqepyMnIOLJ4Cq0Fj7xtaYtjrI2Xxuf3Zmma8_p5p9-55oJiXsCTb4J5FV1_UdTBNve4Jn_ZXUyfIayjo2MrIydWvp67cSZMO6LGyZRTusUYPSRkr8vfuKNHiX3JSDbJioYc8oDpZwtT8rYfiLNxUkNoUR3NxqGdC1g6qgxr46hfr6qSZmNVURU34mGi0XFMUKg3DXat5ON37a4KbOO_p9dL-TWQ6-13GhjgIagfA2n54aG8qNlD5rD065erh2jeJjqNh8gfKQ3avmtgHfpPywi9wQuMTYeDnhowBSrk1NzeMh7xG7WD4E8Taukyms2RVZAb1j9LYDsyttqUTpJZIGgVCF6irLmK90WL53zAr-0I6fRs7Nn9Uf11b6iEwnkNcZKCTJSBKHwzAchrGf3Rgo_W7N8KScWd6kNp0KkPhyK-rp7xu8CWn0900r6IuvUgGqMTzZzN7WoZWPxRYaHvAB_Bz8gcCczaxv3ESJ4Y0EsfFK9Zas9mX-J0STa-BYvslPS_gspClqQT-QXefHXapit5_449ADkDaYmbSk45NIvYb40AMBMthRODEyf9AXyQ15b1gUvVFwGKnJi9Z-SrbF1Ef7Ml5QEmvvaY7yZ_d2Lz4hAkBdMhR0kxCO0__hKCwS4PsgsK9NVk3LUv6HlzY4GaMYXHa2rGyzftOA71G9LP7CtVkIKGioo6lPeoVpCzHql119D_S9parcPzFPuCDmasrqHACFmT_sdR37Os9IItBUw8rhkWnqzt9ZjrgjnQ0vWXZzj9V2TE7cWjCBAyh-trMWOh4MHqanv_JediDyiVmR5T0XL__vTJGXdTRCdJgMMQkV2cwzzfQ4kuGNv_cIPZ2BvdKDKuih6G1FIXUOmw1sgjJ9xVSHENUuqgiWNUjcj3Xy8pcyTJVkk3r_LlLOBepB8-X4F4193r86hy991hKuhSZJs="
+      }
+    },
+    "agent": {
+      "name": "Email Assistant"
+    }
+  },
+  {
+    "type": "tool_call_item",
+    "rawItem": {
+      "type": "function_call",
+      "id": "fc_093ae7551e847789006a551ac70084819598d5a5a10283b990",
+      "callId": "call_Rc8f3ivmqFYs3INGMxhZCO6p",
+      "name": "run_script",
+      "status": "completed",
+      "arguments": "{\"code\":\"const raw = \\\"VG86IHZyajA0OUBnbWFpbC5jb20NClN1YmplY3Q6IENvcnNhaXIgVGVzdA0KQ29udGVudC1UeXBlOiB0ZXh0L3BsYWluOyBjaGFyc2V0PSJVVEYtOCINCg0KSGVsbG8gZnJvbSB0ZXN0Lmpz\\\";\\nconst res = await corsair.gmail.api.messages.send({ userId: 'me', raw });\\nreturn res;\"}",
+      "providerData": {
+        "id": "fc_093ae7551e847789006a551ac70084819598d5a5a10283b990",
+        "type": "function_call"
+      }
+    },
+    "agent": {
+      "name": "Email Assistant"
+    }
+  },
+  {
+    "type": "tool_call_output_item",
+    "rawItem": {
+      "type": "function_call_result",
+      "name": "run_script",
+      "callId": "call_Rc8f3ivmqFYs3INGMxhZCO6p",
+      "status": "completed",
+      "output": {
+        "type": "text",
+        "text": "Error running snippet: [auth-missing:gmail:oauth_2]\n{\"message\":\"[auth-missing:gmail:oauth_2]\",\"pluginId\":\"gmail\",\"authType\":\"oauth_2\",\"name\":\"AuthMissingError\",\"originalLine\":597,\"originalColumn\":17,\"line\":1,\"column\":32199,\"sourceURL\":\"C:\\\\Users\\\\rishj\\\\Desktop\\\\Cohort Assignments\\\\corsair-hackathon\\\\agentic-mail-calendar\\\\node_modules\\\\@corsair-dev\\\\gmail\\\\dist\\\\index.js\",\"stack\":\"AuthMissingError: [auth-missing:gmail:oauth_2]\\n    at <anonymous> (C:\\\\Users\\\\rishj\\\\Desktop\\\\Cohort Assignments\\\\corsair-hackathon\\\\agentic-mail-calendar\\\\node_modules\\\\@corsair-dev\\\\gmail\\\\dist\\\\index.js:1:32199)\\n    at <anonymous> (C:\\\\Users\\\\rishj\\\\Desktop\\\\Cohort Assignments\\\\corsair-hackathon\\\\agentic-mail-calendar\\\\node_modules\\\\corsair\\\\dist\\\\chunk-LSONNUVF.js:25:2521)\\n    at <anonymous> (file:///C:/Users/rishj/Desktop/Cohort%20Assignments/corsair-hackathon/agentic-mail-calendar/node_modules/@corsair-dev/mcp/dist/index.js:4:50)\\n    at anonymous (file:///C:/Users/rishj/Desktop/Cohort%20Assignments/corsair-hackathon/agentic-mail-calendar/node_modules/@corsair-dev/mcp/dist/index.js:5:15)\\n    at <anonymous> (C:\\\\Users\\\\rishj\\\\Desktop\\\\Cohort Assignments\\\\corsair-hackathon\\\\agentic-mail-calendar\\\\node_modules\\\\@corsair-dev\\\\mcp\\\\dist\\\\index.js:82:11)\\n    at <anonymous> (C:\\\\Users\\\\rishj\\\\Desktop\\\\Cohort Assignments\\\\corsair-hackathon\\\\agentic-mail-calendar\\\\node_modules\\\\@corsair-dev\\\\mcp\\\\dist\\\\index.js:334:38)\\n    at _invoke (C:\\\\Users\\\\rishj\\\\Desktop\\\\Cohort Assignments\\\\corsair-hackathon\\\\agentic-mail-calendar\\\\node_modules\\\\@openai\\\\agents-core\\\\dist\\\\tool.mjs:609:38)\\n    at processTicksAndRejections (native:7:39)\"}"
+      }
+    },
+    "agent": {
+      "name": "Email Assistant"
+    },
+    "output": "Error running snippet: [auth-missing:gmail:oauth_2]\n{\"message\":\"[auth-missing:gmail:oauth_2]\",\"pluginId\":\"gmail\",\"authType\":\"oauth_2\",\"name\":\"AuthMissingError\",\"originalLine\":597,\"originalColumn\":17,\"line\":1,\"column\":32199,\"sourceURL\":\"C:\\\\Users\\\\rishj\\\\Desktop\\\\Cohort Assignments\\\\corsair-hackathon\\\\agentic-mail-calendar\\\\node_modules\\\\@corsair-dev\\\\gmail\\\\dist\\\\index.js\",\"stack\":\"AuthMissingError: [auth-missing:gmail:oauth_2]\\n    at <anonymous> (C:\\\\Users\\\\rishj\\\\Desktop\\\\Cohort Assignments\\\\corsair-hackathon\\\\agentic-mail-calendar\\\\node_modules\\\\@corsair-dev\\\\gmail\\\\dist\\\\index.js:1:32199)\\n    at <anonymous> (C:\\\\Users\\\\rishj\\\\Desktop\\\\Cohort Assignments\\\\corsair-hackathon\\\\agentic-mail-calendar\\\\node_modules\\\\corsair\\\\dist\\\\chunk-LSONNUVF.js:25:2521)\\n    at <anonymous> (file:///C:/Users/rishj/Desktop/Cohort%20Assignments/corsair-hackathon/agentic-mail-calendar/node_modules/@corsair-dev/mcp/dist/index.js:4:50)\\n    at anonymous (file:///C:/Users/rishj/Desktop/Cohort%20Assignments/corsair-hackathon/agentic-mail-calendar/node_modules/@corsair-dev/mcp/dist/index.js:5:15)\\n    at <anonymous> (C:\\\\Users\\\\rishj\\\\Desktop\\\\Cohort Assignments\\\\corsair-hackathon\\\\agentic-mail-calendar\\\\node_modules\\\\@corsair-dev\\\\mcp\\\\dist\\\\index.js:82:11)\\n    at <anonymous> (C:\\\\Users\\\\rishj\\\\Desktop\\\\Cohort Assignments\\\\corsair-hackathon\\\\agentic-mail-calendar\\\\node_modules\\\\@corsair-dev\\\\mcp\\\\dist\\\\index.js:334:38)\\n    at _invoke (C:\\\\Users\\\\rishj\\\\Desktop\\\\Cohort Assignments\\\\corsair-hackathon\\\\agentic-mail-calendar\\\\node_modules\\\\@openai\\\\agents-core\\\\dist\\\\tool.mjs:609:38)\\n    at processTicksAndRejections (native:7:39)\"}"
+  },
+  {
+    "type": "reasoning_item",
+    "rawItem": {
+      "type": "reasoning",
+      "id": "rs_093ae7551e847789006a551aca18fc8195a7efdfe0a4a24229",
+      "content": [],
+      "providerData": {
+        "id": "rs_093ae7551e847789006a551aca18fc8195a7efdfe0a4a24229",
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABqVRrOF1mGnJfDQs-Hskcjy-ga7C1qCIQ6y1CLbMx57sY6gfjGJ_KAYtbf8d-_GtI0fLm0G-jq8cuPTXYo7GfS8exrrb9RHu07dOLx9neaoK8LD_mTxSb5TNIza0y1lNH1l_krs1ix-tZ1pLSTACfFJDjuAnCTOfGCzHRWq5ZrTFzP8nPb_DhqVnaz0kW-aVNBzIEiruuz9x_ajeLG_MkOCubX4QNGtNaBxT58J4RKS9CW9mZ6TdLPeP17d_AICrGVJiEG1eVYPOoKnKoU3Ot5i29qZ22ysNQ_eUeHQL188oXwCW6Oxi4J2W-mSDimTfN8tZmiy1MoE3a23eLfjGGrM9iNtLRI9NMS0HOmT4Y20tSccG46DR8Y06VBwVIsF2NJ8dKgLEtJus2SwJUYx6uXBPmh2P40m0PU9Rd8arEd4BUd4UI3fELYbDVdxJQ80gXtCHh9Ql-NPfX6YqIW1MWTAAdmhneQQltxvAo05oFMmHSTNmxWVRQjMABGNHInSlAgRUQyfZ5-yGmKIaW-rXR0Lj4Z-RahwjjyYcQa5WdvrUWo2obpwWECacl1O4pQZ1NI-GovNXhktUrIHFH6EcXiCCfquroy3qRLdEiKi-GHUyljWksbsEdjz8XsVzh90c-LK11VruIg3IU9-C3I4ya0JdaRGBj8RLUik5Gx_wcRsD1lZ0bxYqeBToaUJW0sRufj_UFDE2oc6iP7hNCWLam5ZZjQqPx0XF0efvKda75RKkx5YzFOGQNA-mpI-EJbtv_0_AgmA9wPxGfkaZfXVA58oGdMozVXigBXVU22FomSthpLoo8MQf_xTYZdu3vfOBQcTqoA5qyYWI5oXHGfKIO6m8V-nViGwNesR4Q21faqVPx9D9DQuYsz7xlWkVCJTyVMRa6kAmBqm5ddpMBwI5q1ojFij0FF9HHLoMcqgTbqsuOdZNOwKmJYk93XQ8KEECdTd_OEiagoRG2mHyBV5xRPGgLJ5AqINsyXa9uX2N9ILQTUhC1gE1VVJO0McqQy-2kXRPAwn6nmYg6k4NgP6J2axZYfIf7QApapbK6XRJltnNumN3nmZl8Y2FYfK8H7RqZUAL3siNJ_SHDGp1MHxzWC40_qZgI2q3vwgX67rSXolwRnNr5ryyB7NU8_bizuIdNsoOTHsB3k9z-wQOrBIgsFo2C6CjcG1Hy_AoVRxMbtcZja4qjEflyjJPhNRzZA-Jqr4E_f1Fqp1XNAOnafhNK-BnHM8UOL6aVIIlSfHnASwEiEwpZlHUz3_M7RgF68SdLyivbAnUodiSY4PPpY3wAxEg6_-s8pHTheb-jj-O-opm8hHJey7kJaqAeY26M2U2GVxOVSmGH0rnkptwnqYViJmDgRprBrVAcIz7Y0JrwjQnjqzIegrq2_qxkuaVg7ldr_bD-HZM5hl9BDvA2ukSDpyvzXyaMbSAmPAxStdFvNBr7Z9-LRp8_ouu-eXmnbKy-E3Veoxt05oWtnSEBLrYfXqsMSYeC0KTH9XZ9t3FYkGKrVADtCaEZ49w6HoQYzX8vpYG4wMB-1ZoTyS6n3UkQXimIpw3KpQacKWP6PhlBSzRYk9l7RfPXTl1dkeCkkmhclvLvffzn7BB4duP6XEMiFEZDF5fanqy4bw21gDwHZ7EmyPUZELvpoIiXJHVJ-mg_ndtMOCo0tQ12TtNrPKpaqlmWs_xUaJBmQpeZO1O6QpFaXRq96WNtKF7jDVZJDif5hmh7uRp95Tz7FrJIwoKO2Ehl5Xmgg3pBz_D2PExligpVAwpVvajAry59hH3FY896ZNHvDv7HBUKMO3e8QBVCJ5y4WWpTvwIpEGgMcZ7kxGKHOd7XoTaAQC5r1oO2M9AitvLr85is93kvfpchyi6mPpIIGC8D5mpWJEsmn3HGXXgvrQBveXWrCrK98kC2CkC9rdFZYHzmRXVuXM6WHFYxkmR_wydyi_TehacZE8hULrIxbw6QW0su7PSEWAbUsgK2hMw4xJtU--deHNJU2mng7cRzeWE0x0N9Yxu2Bp-BumMfI1bfmCyABF6ooLnw6juZa7q4QRqIfY_GQU-TF1cmEaT6HKXbmURMPvKn0yUORlWO9o2MVlwbRd9hEX7OviGpwX9vzYky0ppyhMxyH8u20qaoK43dC3wrNPv7PkNZqsRsE7Z34nyLjiNd7i6IH5EWcHmNzCa6j9QAmka3SiLpz5TJjTDWXJgtVTUw1qRfJfZNHp1dZSoQVMNbuuD7nqjDS_8-fZs2XTIimMKISIAE6Je8fWd6fkTOCnwS8oUq1LSoUq1pju_z6_00kK1GI-JHcsMXgM9clYWNLQVrF_MKjUSPLRrsHvHAVhzFZmossgZ1YaxC-XhDilqHka3_PONHwzPt_MGMx9FH7QveIAO9BnKwM2AlkrtukfeypI5Bk4L-r7qjiJfntChd9LyeIRGSqeW-8DOAr0fjMsKMQM1XGxyNILqOu4_gGDZKt56uUThvF4B9qisFA7vuSdwrhE562m3hzr0BLHj8HwBcHYe2g25JKOVGjY9HVW9j-fwr9xYPGZivpRiEY5FzB7MXTRBgShh8IO5oG-aH14L1wq8iAxUBjQW04_S1Kt4Y0NRFkH-jDQCjZSfgFHW3SaUK0l5ha0OfW5FLbuPbqB0fn-9utFIgsCzMr_abf1tOzKiMaViXRCcmBx5A_qGUD7bwjhfqnmY4o1vcfr4wSom37XYTfTqQfI_r50gFmZcgy_Bo_1lzg4AUQG7ZkN1CvONrs-JaEG_rGZOXKfFJ3sq-nssAmlY5aL_lmRz2v2AgL2aBrMGGo5qcAmptP532rppf4E-qhTlYXdwPgf6ETA9VCyDJsdnp603Gh5KWcsuJr_aGv012A1VIuwJlXYnfOZ7-1wrsG-8-zhPsNVkRpb_Xm9JYWXhD_HYSYTuIz_cqT0oPLBKyY-3Z1gjVrVVFSjkTOnDRONYGqXRsg1QhRPUYPD9ze-5VgbAaQF0yfj_uhHE4lhsJK3m5HPAz8bcw-_1s_sw98ZvQabEX9feC0wvidB-TB7YTzBtrodjqd0ebVvCj5eUIHsdy4qkiu8yXkDY5bscHi5E1ppmx_Rw8OaBiwcPaqcE9lGvQ4i6Dk8qI9cSrZ_-MAbb0-Dy8afCd5Fv_b_AR4q8HSAqbpdkcNxGTGW7vAOyptRZJ2_PnQ89Vz3OJZOY4rESNzY5e86W82o4cQupAZxISvI_qcSFXM1HM-mXNJCDcKvEYvf-PoU7-haHjEWX-UuHbvibwJcfJtB1ToLXRijyWalzduypGLDXzWYVYIMZSKnp5g-9oCYqV2jA5emHfPFp8b9HX5jcnSdWRTSaB9Rw47Ks4wDZae74yi76a-eK8YeVMnsLCjqMSwdaipPTqvpGUOxISmlbpLH94zGYbK5tcmVrGCYcyFpvwkhJDW4xjfdT-51gS7FKSM0w1qvAF9ZNIKaEKhAN4H47InnIihKdfQcynWcgD7AfysY3_olGMWAxRvaD61nw5atVUPoLVMmhQ3PNRc0to7wL2tDSlZK_zV"
+      }
+    },
+    "agent": {
+      "name": "Email Assistant"
+    }
+  },
+  {
+    "type": "message_output_item",
+    "rawItem": {
+      "id": "msg_093ae7551e847789006a551acdecb88195a2e743f809bf91c7",
+      "type": "message",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "output_text",
+          "text": "I couldn't send the email — sending failed due to missing Gmail authorization. Please reconnect your Gmail account and tell me to send it again.",
+          "providerData": {
+            "annotations": [],
+            "logprobs": []
+          }
+        }
+      ],
+      "status": "completed",
+      "providerData": {}
+    },
+    "agent": {
+      "name": "Email Assistant"
+    }
+  }
+]
