@@ -14,11 +14,52 @@ export async function GET() {
 
   const tenant = corsair.withTenant(session.user.id);
 
-  const messages = await tenant.gmail.api.messages.list({
-    maxResults: 10,
+  const response = await tenant.gmail.api.messages.list({
+    maxResults: 20,
   });
 
-  console.dir(messages, { depth: null });
+  if (!response.messages?.length) {
+    return NextResponse.json([]);
+  }
+
+  const inbox = await Promise.all(
+    response.messages.map(async ({ id }) => {
+      const full = await tenant.gmail.api.messages.get({
+        id,
+      });
+
+      const messageHeaders = full.payload?.headers || [];
+
+      const getHeader = (name) =>
+        messageHeaders.find(
+          (header) => header.name.toLowerCase() === name.toLowerCase(),
+        )?.value || "";
+
+      return {
+        id: full.id,
+        threadId: full.threadId,
+
+        from: getHeader("From"),
+        to: getHeader("To"),
+        subject: getHeader("Subject"),
+        date: getHeader("Date"),
+
+        snippet: full.snippet || "",
+
+        unread: full.labelIds?.includes("UNREAD") || false,
+        starred: full.labelIds?.includes("STARRED") || false,
+
+        labels: full.labelIds || [],
+
+        historyId: full.historyId,
+        internalDate: full.internalDate,
+      };
+    }),
+  );
+
+  return NextResponse.json(inbox);
+
+  // console.log("Messages list response:", messages);
 
   return NextResponse.json(messages);
 }

@@ -23,6 +23,7 @@
     "better-auth": "^1.6.19",
     "corsair": "^0.1.92",
     "dotenv": "^17.4.2",
+    "framer-motion": "^12.42.2",
     "lucide-react": "^1.21.0",
     "next": "16.2.9",
     "pg": "^8.21.0",

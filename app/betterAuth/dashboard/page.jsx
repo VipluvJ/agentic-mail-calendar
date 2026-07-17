@@ -16,29 +16,6 @@ export default async function Home() {
     console.log("DED");
   }
 
-  // const tenant = corsair.withTenant(session.user.id);
-
-  // const messages = await tenant.gmail.api.messages.list({
-  //   maxResults: 5,
-  // });
-
-  // console.log(messages);
-
-  // console.log(Object.keys(tenant.googlecalendar.api));
-  // console.log(Object.keys(tenant.googlecalendar.api.calendar));
-  // console.log(Object.keys(tenant.googlecalendar.api.events));
-  // console.dir(tenant.googlecalendar.api.events.create, { depth: 2 });
-
-  // try {
-  //   const events = await tenant.googlecalendar.api.events.getMany({});
-
-  //   console.log("✅ Calendar connected");
-  //   console.log(events);
-  // } catch (err) {
-  //   console.error("❌ Calendar not connected");
-  //   console.error(err);
-  // }
-
   return (
     <main className="min-h-screen bg-gradient-to-b from-black via-slate-950 to-black flex items-center justify-center p-6">
       <div className="w-full max-w-xl rounded-3xl border border-white/10 bg-white/[0.03] backdrop-blur-xl shadow-2xl p-10">
@@ -60,18 +37,14 @@ export default async function Home() {
           </p>
         </div>
         {/* Google Button */}
-        <button className="group mt-10 w-full rounded-2xl border border-white/10 bg-white/[0.03] hover:bg-white/[0.06] transition-all p-5 flex items-center justify-between">
-          <div className="flex items-center gap-4">
-            <img
-              src="https://www.google.com/favicon.ico"
-              alt="Google"
-              className="h-8 w-8"
-            />
-            <Link href="/api/connect/gmail">Connect Gmail</Link>
-          </div>
+        <Link
+          href="/api/connect/gmail"
+          className="group mt-10 flex w-full items-center justify-between rounded-2xl border border-white/10 bg-white/[0.03] p-5 transition hover:bg-white/[0.06]"
+        >
+          <div className="flex items-center gap-4">...</div>
 
-          <ChevronRight className="text-slate-500 group-hover:text-white transition" />
-        </button>
+          <ChevronRight />
+        </Link>
         {/* Calendar Button */}
         {
           <button className="group mt-5 w-full rounded-2xl border border-white/10 bg-white/[0.03] hover:bg-white/[0.06] transition-all p-5 flex items-center justify-between">

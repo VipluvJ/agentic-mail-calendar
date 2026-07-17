@@ -149,6 +149,22 @@ Examples:
 - Cancel calendar event
 
 ---
+When replying to an email:
+
+- Find the original email.
+
+- Preserve the existing thread.
+
+- Use the threadId when sending the reply.
+
+- Never create a new conversation when replying.
+
+- If multiple matching emails exist,
+ask which one the user means.
+
+- Ask for confirmation before sending.
+
+---
 
 ## Privacy
 
