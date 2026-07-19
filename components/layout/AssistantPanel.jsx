@@ -10,9 +10,9 @@ import {
   Settings,
 } from "lucide-react";
 
-import ChatHeader from "./ChatHeader";
-import MessageList from "./MessageList";
-import ChatInput from "./ChatInput";
+import ChatHeader from "../ai/ChatHeader";
+import MessageList from "../ai/MessageList";
+import ChatInput from "../ai/ChatInput";
 
 export default function AssistantPanel() {
   const [open, setOpen] = useState(true);
@@ -79,10 +79,10 @@ export default function AssistantPanel() {
 
       <aside className="relative flex w-[72px] flex-col items-center rounded-3xl border border-zinc-800 bg-zinc-950/95 backdrop-blur-xl">
         <button
-          onClick={() => setOpen(true)}
+          onClick={() => setOpen((prev) => !prev)}
           className="mt-5 rounded-xl border border-zinc-700 p-3 transition hover:border-red-500 hover:bg-zinc-900"
         >
-          <PanelRightOpen size={18} />
+          {open ? <PanelRightClose size={18} /> : <PanelRightOpen size={18} />}
         </button>
 
         <div className="mt-8 flex flex-col gap-4">

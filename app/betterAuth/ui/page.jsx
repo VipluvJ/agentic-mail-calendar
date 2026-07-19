@@ -1,38 +1,33 @@
+"use client";
+
+import { useState } from "react";
+
 import Sidebar from "../../../components/layout/sidebar";
 import TopNavbar from "../../../components/layout/TopNavigation";
+import AssistantPanel from "../../../components/layout/AssistantPanel";
+
 import Inbox from "../../../components/gmail/Inbox";
-import AssistantPanel from "../../../components/ai/AssistantPanel";
-import { headers } from "next/headers";
-import { authInstance } from "../../../server/auth/authInstance";
-import { getInbox } from "../../../server/gmail/getInbox";
+import CalendarView from "../../../components/calendar/CalendarView";
 
-export default async function UIPage() {
-  const session = await authInstance.api.getSession({
-    headers: await headers(),
-  });
-
-  if (!session) {
-    return null;
-  }
+export default function UIPage() {
+  const [activeView, setActiveView] = useState("gmail");
 
   return (
-    <main className="flex h-screen overflow-hidden bg-[#090909] text-white">
-      <Sidebar />
+    <div className="flex h-screen overflow-hidden bg-black text-white">
+      {/* Left Sidebar */}
+      <Sidebar activeView={activeView} />
 
-      <section className="flex flex-1 flex-col gap-6 p-6 overflow-hidden">
-        <TopNavbar />
+      {/* Main Content */}
+      <div className="flex min-w-0 flex-1 flex-col overflow-hidden">
+        <TopNavbar activeView={activeView} setActiveView={setActiveView} />
 
-        {/* Workspace */}
-        <div className="relative flex flex-1 overflow-hidden">
-          {/* Inbox */}
-          <div className="flex-1 overflow-hidden">
-            <Inbox />
-          </div>
-
-          {/* AI Assistant */}
-          <AssistantPanel />
+        <div className="flex-1 overflow-hidden">
+          {activeView === "gmail" ? <Inbox /> : <CalendarView />}
         </div>
-      </section>
-    </main>
+      </div>
+
+      {/* AI Assistant */}
+      <AssistantPanel />
+    </div>
   );
 }
