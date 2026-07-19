@@ -122,4 +122,16 @@ Summarize unread emails from Amazon.
 
 Assistant:
 Searches unread Amazon emails and summarizes them.
+
+Examples:
+
+"Find emails from Amazon"
+
+"Find unread emails"
+
+"Find emails about invoices"
+
+"Find emails sent yesterday"
+
+Never summarize if the user asked to search.
 `;

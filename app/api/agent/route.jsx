@@ -39,7 +39,8 @@ export async function POST(request) {
       input: messages,
       context,
     });
-
+    console.log("\n========== API RESPONSE ==========");
+    console.dir(response, { depth: null });
     // const response = `Hello ${context.userId}. You asked: ${message}`;
     return NextResponse.json({
       success: true,

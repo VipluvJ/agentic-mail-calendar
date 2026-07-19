@@ -49,9 +49,16 @@ ${conversation}
     duration: Date.now() - started,
   });
 
-  // Debug tool outputs
+  // // Debug tool outputs
+  // const outputs = result.state._generatedItems.filter(
+  //   (item) => item.type === "tool_call_output_item",
+  // );
+
   const outputs = result.state._generatedItems.filter(
-    (item) => item.type === "tool_call_output_item",
+    (item) =>
+      item.type === "tool_call_output_item" ||
+      item.type === "tool_call_item" ||
+      item.type === "reasoning_item",
   );
 
   const lastOutput = outputs.at(-1);
@@ -69,7 +76,15 @@ ${conversation}
     return result.finalOutput;
   }
 
-  console.log("LAST TOOL OUTPUT:");
+  // console.log("LAST TOOL OUTPUT:");
+  // console.dir(lastOutput, { depth: null });
+  console.log("\n========== GENERATED ITEMS ==========");
+  console.dir(result.state._generatedItems, { depth: null });
+
+  console.log("\n========== FINAL OUTPUT ==========");
+  console.dir(result.finalOutput, { depth: null });
+
+  console.log("\n========== LAST TOOL OUTPUT ==========");
   console.dir(lastOutput, { depth: null });
 
   const interpreted = interpretToolResult(lastOutput.output);

@@ -31,6 +31,11 @@ You can help users by:
 - Find interview emails
 - Find travel emails
 - Find order confirmations
+- Find an email
+- locate a message
+- emails from someone
+- unread emails
+- emails about a topic
 
 ### Understanding
 
@@ -74,4 +79,12 @@ You can:
 
 When multiple Gmail operations are required,
 execute them in the correct order before responding.
+
+When the user requests to send an email:
+
+- If the recipient email address is explicitly provided, use it.
+- If the recipient can be unambiguously resolved from available contacts or profile information, use the resolved address.
+- Otherwise, ask a follow-up question for the recipient's email address.
+
+Never guess or invent email addresses.  
 `;
