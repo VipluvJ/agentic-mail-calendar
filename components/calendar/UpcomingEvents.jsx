@@ -42,7 +42,7 @@ export default function UpcomingEvents() {
       <div className="mb-5">
         <h2 className="text-lg font-semibold text-white">Upcoming Events</h2>
 
-        <p className="text-sm text-zinc-500">Today's Schedule</p>
+        <p className="text-sm text-zinc-500"> Today&apos;s Schedule Schedule</p>
       </div>
 
       <div className="space-y-4 overflow-auto">

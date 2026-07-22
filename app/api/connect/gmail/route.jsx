@@ -27,16 +27,16 @@ export async function GET(request) {
 
   const redirectUri = `${APP_URL}/api/corsair/gmail-callback`;
 
-  console.log("redirect url", redirectUri);
+  // console.log("redirect url", redirectUri);
 
   // const plugin = await corsair.manage.plugins.get("gmail");
   const plugin = await corsair.manage.plugins.get("gmail");
 
-  console.log("Plugin Keys:");
-  console.log(Object.keys(plugin));
+  // console.log("Plugin Keys:");
+  // console.log(Object.keys(plugin));
 
-  console.log("Plugin:");
-  console.dir(plugin, { depth: 2 });
+  // console.log("Plugin:");
+  // console.dir(plugin, { depth: 2 });
 
   if (plugin.keys) {
     console.log("Plugin Keys API:");
@@ -49,25 +49,25 @@ export async function GET(request) {
     redirectUri,
   });
 
-  console.log("Generated OAuth URL:");
-  console.log(url);
+  // console.log("Generated OAuth URL:");
+  // console.log(url);
 
-  console.log("OAuth URL:", url);
+  // console.log("OAuth URL:", url);
 
   const oauthUrl = new URL(url);
-  console.log("Redirect URI in OAuth URL:");
-  console.log(oauthUrl.searchParams.get("redirect_uri"));
+  // console.log("Redirect URI in OAuth URL:");
+  // console.log(oauthUrl.searchParams.get("redirect_uri"));
 
-  console.log("State:");
-  console.log(oauthUrl.searchParams.get("state"));
+  // console.log("State:");
+  // console.log(oauthUrl.searchParams.get("state"));
 
-  console.log("Access Type:");
-  console.log(oauthUrl.searchParams.get("access_type"));
+  // console.log("Access Type:");
+  // console.log(oauthUrl.searchParams.get("access_type"));
 
-  console.log("Prompt:");
-  console.log(oauthUrl.searchParams.get("prompt"));
+  // console.log("Prompt:");
+  // console.log(oauthUrl.searchParams.get("prompt"));
 
-  console.log("Redirect URI:", oauthUrl.searchParams.get("redirect_uri"));
+  // console.log("Redirect URI:", oauthUrl.searchParams.get("redirect_uri"));
 
   const response = NextResponse.redirect(url);
 

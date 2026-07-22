@@ -1,18 +1,88 @@
 "use client";
 
+import { useRef, useState } from "react";
 import { Clock } from "lucide-react";
 
-export default function EventCard({ title, time, color = "bg-red-500" }) {
-  return (
-    <div
-      className={`mb-1 rounded-md ${color} px-2 py-1 text-left text-[11px] text-white transition hover:scale-[1.02] hover:shadow-lg`}
-    >
-      <div className="truncate font-medium">{title}</div>
+import Portal from "../../app/betterAuth/ui/Portal";
+import EventTooltip from "./EventTooltip";
 
-      <div className="mt-1 flex items-center gap-1 opacity-80">
-        <Clock size={10} />
-        <span>{time}</span>
+export default function EventCard({
+  event,
+  title,
+  time,
+  color = "bg-red-500",
+}) {
+  const [hovered, setHovered] = useState(false);
+
+  const [position, setPosition] = useState({
+    x: 0,
+    y: 0,
+  });
+
+  const timeoutRef = useRef();
+
+  function handleEnter(e) {
+    const rect = e.currentTarget.getBoundingClientRect();
+
+    const tooltipWidth = 320;
+
+    let x = rect.right + 12;
+
+    if (x + tooltipWidth > window.innerWidth) {
+      x = rect.left - tooltipWidth - 12;
+    }
+
+    let y = rect.top;
+
+    if (y + 450 > window.innerHeight) {
+      y = window.innerHeight - 460;
+    }
+
+    setPosition({ x, y });
+    setHovered(true);
+  }
+
+  function handleLeave() {
+    timeoutRef.current = setTimeout(() => {
+      setHovered(false);
+    }, 150);
+  }
+  const allDay = !event?.start?.dateTime;
+
+  return (
+    <>
+      <div
+        onMouseEnter={handleEnter}
+        onMouseLeave={handleLeave}
+        className="
+          flex cursor-pointer items-center gap-2
+          rounded-md border border-zinc-800
+          bg-zinc-900
+          px-2 py-1.5
+          transition-all
+          duration-150
+          hover:border-zinc-700
+          hover:bg-zinc-800
+        "
+      >
+        <div className={`h-2.5 w-2.5 rounded-full ${color}`} />
+
+        <div className="min-w-0 flex-1">
+          <div className="truncate text-xs font-medium text-white">{title}</div>
+
+          <div className="flex items-center gap-1 text-[10px] text-zinc-400">
+            {!allDay && <Clock size={10} />}
+
+            <span>{allDay ? "All Day" : time}</span>
+          </div>
+        </div>
       </div>
-    </div>
+
+      {hovered && (
+        <Portal>
+          <EventTooltip event={event} x={position.x} y={position.y} />
+        </Portal>
+      )}
+    </>
   );
 }

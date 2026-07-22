@@ -12,8 +12,7 @@ export default function MonthView({ events = [], currentDate }) {
   const currentMonth = currentDate.getMonth();
 
   const groupedEvents = useMemo(() => {
-    const grouped = {};
-
+    const grouped = Object.create(null);
     events.forEach((event) => {
       const start = event.start?.dateTime || event.start?.date;
 
@@ -21,8 +20,12 @@ export default function MonthView({ events = [], currentDate }) {
 
       const date = new Date(start);
 
-      const key = date.toISOString().split("T")[0];
-
+      const key =
+        date.getFullYear() +
+        "-" +
+        String(date.getMonth() + 1).padStart(2, "0") +
+        "-" +
+        String(date.getDate()).padStart(2, "0");
       if (!grouped[key]) {
         grouped[key] = [];
       }

@@ -59,7 +59,5 @@ export async function GET() {
 
   return NextResponse.json(inbox);
 
-  // console.log("Messages list response:", messages);
-
   return NextResponse.json(messages);
 }

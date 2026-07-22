@@ -21,6 +21,7 @@ export default function CalendarView() {
       try {
         const res = await fetch("/api/connect/calendar/events");
         const data = await res.json();
+        console.log("Calendar API", data.events);
 
         setEvents(data.events || []);
       } catch (err) {

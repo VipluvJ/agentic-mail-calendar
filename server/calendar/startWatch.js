@@ -10,7 +10,7 @@ export async function startCalendarWatch(tenantId) {
     maxResults: 1,
   });
 
-  console.log(events);
+  // console.log(events);
 
   if (!accessToken) {
     throw new Error("No Calendar access token found.");
@@ -19,7 +19,7 @@ export async function startCalendarWatch(tenantId) {
   const channelId = crypto.randomUUID();
 
   const webhookUrl = `${process.env.BETTER_AUTH_URL}/api/webhooks/calendar-webhooks`;
-  console.log("Calendar Token:", accessToken);
+  // console.log("Calendar Token:", accessToken);
   const response = await fetch(
     "https://www.googleapis.com/calendar/v3/calendars/primary/events/watch",
     {
@@ -38,8 +38,8 @@ export async function startCalendarWatch(tenantId) {
 
   const body = await response.text();
 
-  console.log("Calendar Watch Status:", response.status);
-  console.log("Calendar Watch Response:", body);
+  // console.log("Calendar Watch Status:", response.status);
+  // console.log("Calendar Watch Response:", body);
 
   if (!response.ok) {
     throw new Error(body);
@@ -47,8 +47,8 @@ export async function startCalendarWatch(tenantId) {
 
   const data = JSON.parse(body);
 
-  console.log("✅ Calendar watch started");
-  console.log(data);
+  // console.log("✅ Calendar watch started");
+  // console.log(data);
 
   return data;
 }

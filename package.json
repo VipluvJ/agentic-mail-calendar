@@ -37,6 +37,7 @@
     "@types/pg": "^8.20.0",
     "eslint": "^9",
     "eslint-config-next": "16.2.9",
+    "knip": "^6.27.0",
     "tailwindcss": "^4"
   },
   "ignoreScripts": [

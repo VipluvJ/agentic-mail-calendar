@@ -44,6 +44,7 @@ export default function DayCell({ date, currentMonth, today, events = [] }) {
           return (
             <EventCard
               key={event.id}
+              event={event}
               title={event.summary || "Untitled Event"}
               time={
                 isAllDay

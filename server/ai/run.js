@@ -63,13 +63,13 @@ ${conversation}
 
   const lastOutput = outputs.at(-1);
 
-  for (const output of outputs) {
-    console.log({
-      name: output.rawItem.name,
-      status: output.rawItem.status,
-      output: output.output,
-    });
-  }
+  // for (const output of outputs) {
+  //   console.log({
+  //     name: output.rawItem.name,
+  //     status: output.rawItem.status,
+  //     output: output.output,
+  //   });
+  // }
 
   if (!lastOutput) {
     console.log("No tool output for this request.");
@@ -78,18 +78,18 @@ ${conversation}
 
   // console.log("LAST TOOL OUTPUT:");
   // console.dir(lastOutput, { depth: null });
-  console.log("\n========== GENERATED ITEMS ==========");
-  console.dir(result.state._generatedItems, { depth: null });
+  // console.log("\n========== GENERATED ITEMS ==========");
+  // console.dir(result.state._generatedItems, { depth: null });
 
-  console.log("\n========== FINAL OUTPUT ==========");
-  console.dir(result.finalOutput, { depth: null });
+  // console.log("\n========== FINAL OUTPUT ==========");
+  // console.dir(result.finalOutput, { depth: null });
 
-  console.log("\n========== LAST TOOL OUTPUT ==========");
-  console.dir(lastOutput, { depth: null });
+  // console.log("\n========== LAST TOOL OUTPUT ==========");
+  // console.dir(lastOutput, { depth: null });
 
   const interpreted = interpretToolResult(lastOutput.output);
 
-  console.log("INTERPRETED:", interpreted);
+  // console.log("INTERPRETED:", interpreted);
 
   if (interpreted) {
     return interpreted.message;

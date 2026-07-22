@@ -23,34 +23,12 @@ export async function handleOAuthCallback(req, options) {
     return NextResponse.json({ error: "Invalid OAuth state" }, { status: 400 });
   }
 
-  // console.log("OAuth tenant:", tenantId);
-
-  // console.log("Calendar callback reached");
-
-  // const result = await processOAuthCallback(corsair, {
-  //   code,
-  //   state,
-  //   redirectUri,
-  // });
-  // console.log(result);
-  // // console.log("OAuth tenant:", tenantId);
-  // console.log("OAuth callback completed");
-
-  console.log("1. Callback reached");
-
   try {
-    console.log("2. Before processOAuthCallback");
-
     const result = await processOAuthCallback(corsair, {
       code,
       state,
       redirectUri,
     });
-
-    console.log("3. processOAuthCallback returned");
-    console.dir(result, { depth: null });
-
-    console.log("4. Running afterConnect");
 
     if (afterConnect) {
       await afterConnect(result);

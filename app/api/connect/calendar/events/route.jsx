@@ -17,7 +17,7 @@ export async function GET() {
 
     const tenant = corsair.withTenant(session.user.id);
 
-    const response = await tenant.googlecalendar.api.events.list({
+    const response = await tenant.googlecalendar.api.events.getMany({
       maxResults: 250,
       singleEvents: true,
       orderBy: "startTime",

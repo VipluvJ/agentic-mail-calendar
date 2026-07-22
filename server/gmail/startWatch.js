@@ -29,8 +29,8 @@ export async function startGmailWatch(tenantId) {
 
   const body = await response.text();
 
-  console.log("Status:", response.status);
-  console.log("Response Body:", body);
+  // console.log("Status:", response.status);
+  // console.log("Response Body:", body);
 
   if (!response.ok) {
     throw new Error(body);

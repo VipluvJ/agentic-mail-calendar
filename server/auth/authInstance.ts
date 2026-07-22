@@ -4,7 +4,7 @@ import { prisma } from "../../lib/db";
 
 export const authInstance = betterAuth({
   baseURL: process.env.BETTER_AUTH_URL,
-  // basePath: "/api/corsair",
+  secret: process.env.BETTER_AUTH_SECRET,
 
   database: prismaAdapter(prisma, {
     provider: "postgresql",
